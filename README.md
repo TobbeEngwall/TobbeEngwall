@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/TobbeEngwall/KeyControl/main/DOCS/images/Blank%20background.jpg" width="100%" alt="Banner">
+  <img src="assets/banner.svg" width="100%" alt="Banner">
 </div>
 
 I'm a master's student in mechatronics at KTH, Stockholm.\
