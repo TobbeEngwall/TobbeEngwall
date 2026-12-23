@@ -38,7 +38,7 @@ Some QoL AHKv2 features for Valheim.
 <!-- languages:start -->
 ## Languages
 
-<img src="assets/languages.svg" width="560" alt="Programming language distribution">
+<img src="assets/languages.svg" width="360" alt="Programming language distribution">
 
 <sub>By code size across my public repositories, excluding forks and this profile.</sub>
 <!-- languages:end -->
