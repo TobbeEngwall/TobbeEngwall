@@ -18,6 +18,7 @@ jobs:
       - name: Save changes
         run: |
           git add README.md
+          if [ -f assets/languages.svg ]; then git add assets/languages.svg; fi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
