@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="122" viewBox="0 0 720 122" role="img" aria-labelledby="title description">
+<title id="title">Repository languages</title>
+<desc id="description">C++ 85.9%, AutoHotkey 10.3%, Python 3.4%, C 0.4%</desc>
+<rect x=".5" y=".5" width="719" height="121" rx="10" fill="#0c1722" stroke="#284553"/>
+<defs><clipPath id="bar"><rect x="24" y="24" width="672" height="16" rx="8"/></clipPath></defs>
+<g clip-path="url(#bar)">
+<rect x="24.00000" y="24" width="577.57301" height="16" fill="#77e6ce"/>
+<rect x="601.57301" y="24" width="69.15021" height="16" fill="#9abaf5"/>
+<rect x="670.72323" y="24" width="22.77569" height="16" fill="#86d5ec"/>
+<rect x="693.49892" y="24" width="2.50108" height="16" fill="#d2e4ff"/>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">
+<circle cx="29" cy="64" r="5" fill="#77e6ce"/>
+<text x="42" y="69" fill="#e1edf6">C++</text>
+<text x="348" y="69" fill="#77e6ce" text-anchor="end">85.9%</text>
+<circle cx="377" cy="64" r="5" fill="#9abaf5"/>
+<text x="390" y="69" fill="#e1edf6">AutoHotkey</text>
+<text x="696" y="69" fill="#9abaf5" text-anchor="end">10.3%</text>
+<circle cx="29" cy="94" r="5" fill="#86d5ec"/>
+<text x="42" y="99" fill="#e1edf6">Python</text>
+<text x="348" y="99" fill="#86d5ec" text-anchor="end">3.4%</text>
+<circle cx="377" cy="94" r="5" fill="#d2e4ff"/>
+<text x="390" y="99" fill="#e1edf6">C</text>
+<text x="696" y="99" fill="#d2e4ff" text-anchor="end">0.4%</text>
+</g>
+</svg>

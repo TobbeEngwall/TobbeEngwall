@@ -38,7 +38,7 @@ Some QoL AHKv2 features for Valheim.
 <!-- languages:start -->
 ## Languages
 
-C++ 85.9% · AutoHotkey 10.3% · Python 3.4% · C 0.4%
+<img src="assets/languages.svg" width="100%" alt="Programming language distribution">
 
 <sub>By code size across my public repositories, excluding forks and this profile.</sub>
 <!-- languages:end -->
