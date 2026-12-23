@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Banner">
+  <img src="https://raw.githubusercontent.com/TobbeEngwall/KeyControl/main/DOCS/images/Blank%20background.jpg" width="100%" alt="Banner">
 </div>
 
 I'm a master's student in mechatronics at KTH, Stockholm.\
@@ -36,7 +36,11 @@ Some QoL AHKv2 features for Valheim.
 
 
 <!-- languages:start -->
-<!-- GitHub Actions adds a language summary here. -->
+## Languages
+
+C++ 85.9% · AutoHotkey 10.3% · Python 3.4% · C 0.4%
+
+<sub>By code size across my public repositories, excluding forks and this profile.</sub>
 <!-- languages:end -->
 
 
