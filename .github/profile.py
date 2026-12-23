@@ -87,7 +87,7 @@ def summary(counts):
 
     return (
         '## Languages\n\n'
-        '<img src="assets/languages.svg" width="100%" alt="Programming language distribution">\n\n'
+        '<img src="assets/languages.svg" width="560" alt="Programming language distribution">\n\n'
         '<sub>By code size across my public repositories, excluding forks and this profile.</sub>'
     )
 
