@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="142" viewBox="0 0 360 142">
+<title>Repository languages</title>
+<rect x=".5" y=".5" width="359" height="141" rx="10" fill="#0c1722" stroke="#284553"/>
+<defs><clipPath id="bar"><rect x="18" y="18" width="324" height="12" rx="3"/></clipPath></defs>
+<g clip-path="url(#bar)">
+<rect x="18.00000" y="18" width="278.47270" height="12" fill="#f34b7d"/>
+<rect x="296.47270" y="18" width="33.34028" height="12" fill="#6594b9"/>
+<rect x="329.81298" y="18" width="10.98114" height="12" fill="#3572A5"/>
+<rect x="340.79412" y="18" width="1.20588" height="12" fill="#555555"/>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">
+<circle cx="23" cy="47" r="4" fill="#f34b7d"/>
+<text x="36" y="52" fill="#e1edf6">C++<tspan dx="8" fill="#f34b7d">85.9%</tspan></text>
+<circle cx="23" cy="71" r="4" fill="#6594b9"/>
+<text x="36" y="76" fill="#e1edf6">AutoHotkey<tspan dx="8" fill="#6594b9">10.3%</tspan></text>
+<circle cx="23" cy="95" r="4" fill="#3572A5"/>
+<text x="36" y="100" fill="#e1edf6">Python<tspan dx="8" fill="#3572A5">3.4%</tspan></text>
+<circle cx="23" cy="119" r="4" fill="#555555"/>
+<text x="36" y="124" fill="#e1edf6">C<tspan dx="8" fill="#555555">0.4%</tspan></text>
+</g>
+</svg>
